@@ -76,3 +76,7 @@ export function getRepoDetails(repoUrl: string): {
     };
   }
 }
+
+export function getIssuesUrl(project: Pick<Project, "repoUrl">): string {
+  return `${project.repoUrl.replace(/\/$/, "")}/issues?q=is%3Aopen+label%3A%22good+first+issue%22`;
+}

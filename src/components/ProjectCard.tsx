@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import {
+  getIssuesUrl,
   getProjectPath,
   getRepoDetails,
   helpTypeLabels,
@@ -17,7 +18,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const helpLabelId = `${project.slug}-help-needed`;
   const topicsLabelId = `${project.slug}-topics`;
 
-  const goodFirstIssuesUrl = `${project.repoUrl.replace(/\/$/, "")}/issues?q=is%3Aopen+label%3A%22good+first+issue%22`;
+  const goodFirstIssuesUrl = getIssuesUrl(project);
 
   return (
     <article className="flex h-full flex-col rounded-lg border border-black/10 bg-white p-6 text-left shadow-sm transition-shadow focus-within:border-black/20 focus-within:shadow-md hover:border-black/20 hover:shadow-md motion-reduce:transition-none">

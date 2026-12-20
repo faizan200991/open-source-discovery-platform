@@ -6,7 +6,7 @@ import { navLinks, siteName } from "@/lib/site";
 const focusClassName =
   "rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
-const linkClassName = `${focusClassName} hover:underline aria-[current=page]:font-semibold aria-[current=page]:underline aria-[current=page]:underline-offset-4`;
+const linkClassName = `${focusClassName} hover:underline aria-[current=page]:font-semibold aria-[current=page]:underline aria-[current=page]:underline-offset-4 aria-[current=true]:font-semibold aria-[current=true]:underline aria-[current=true]:underline-offset-4`;
 
 export function SiteHeader() {
   return (

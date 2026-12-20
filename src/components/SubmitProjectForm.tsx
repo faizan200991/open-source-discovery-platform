@@ -5,7 +5,7 @@ import { helpTypeLabels, helpTypes } from "@/lib/projects";
 export function SubmitProjectForm() {
 
   return (
-    <form className="flex flex-col gap-4">
+    <form onSubmit={(event) => event.preventDefault()} className="flex flex-col gap-4">
     <div className="flex flex-col gap-4">
       <label htmlFor="name" className="font-bold">
         Project Name
@@ -60,9 +60,10 @@ export function SubmitProjectForm() {
         aria-describedby="topics-help"
         className="border p-2"
       />
-      <button type="submit" className="bg-blue-600 text-white p-2 rounded w-50">
+      <button type="submit" disabled aria-describedby="submission-status" className="bg-gray-200 text-gray-700 p-2 rounded w-50 cursor-not-allowed">
         Submit
       </button>
+      <p id="submission-status" className="text-sm">Submissions open soon.</p>
     </div>
     </form>
   );

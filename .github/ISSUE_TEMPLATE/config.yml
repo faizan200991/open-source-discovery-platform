@@ -2,7 +2,7 @@ blank_issues_enabled: true
 contact_links:
   - name: Submit a project to be listed
     url: https://open-source-discovery-platform.vercel.app/submit-project
-    about: Projects are listed through the form on the site. Check what can be listed first on the guidelines page.
+    about: Project submissions are not open yet. Visit the site to preview the form and check the submission guidelines.
   - name: Report a security vulnerability
     url: https://github.com/hannahro15/open-source-discovery-platform/security/advisories/new
     about: Please report security problems privately, not in a public issue.
